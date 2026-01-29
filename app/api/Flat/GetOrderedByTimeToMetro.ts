@@ -22,7 +22,7 @@ export const getOrderedByTimeToMetro = async ({
         queryParams.append('page', page.toString());
         queryParams.append('size', size.toString());
         const response = await apiForSecond.get(
-            `/flats/get-ordered-by-time-to-metro/${transportType}/${sortType}`,
+            `/flats/agency/get-ordered-by-time-to-metro/${transportType}/${sortType}`,
             { params: queryParams }
         );
         const responseWrapperListFlats = parseWrapperListFlatsXml(response.data);

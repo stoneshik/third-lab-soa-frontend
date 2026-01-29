@@ -13,7 +13,7 @@ export const findWithBalcony = async (
     { priceType, balconyType }: ParamsFindWithBalcony
 ): Promise<Flat> => {
     try {
-        const response = await apiForSecond.get(`/flats/find-with-balcony/${priceType}/${balconyType}`);
+        const response = await apiForSecond.get(`/flats/agency/find-with-balcony/${priceType}/${balconyType}`);
         const responseFlat = parseFlatXml(response.data);
         return responseFlat as Flat;
     } catch (error) {
